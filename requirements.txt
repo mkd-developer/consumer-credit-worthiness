@@ -6,6 +6,11 @@ notebook>=7.0.0
 numpy>=1.24.0
 pandas>=2.0.0
 
+# Economic data API
+fredapi>=0.5.0
+python-dotenv>=1.0.0
+certifi>=2023.0.0
+
 # Visualization
 matplotlib>=3.7.0
 
