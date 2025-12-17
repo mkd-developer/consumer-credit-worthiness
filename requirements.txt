@@ -1,0 +1,13 @@
+# Core Jupyter dependencies
+jupyter>=1.0.0
+notebook>=7.0.0
+
+# Data manipulation and analysis
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Utilities
+ipywidgets>=8.0.0
